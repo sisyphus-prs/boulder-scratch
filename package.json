@@ -1,0 +1,9 @@
+{
+  "name": "boulder-scratch",
+  "version": "1.0.0",
+  "description": "Tiny slugify utility",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  }
+}
